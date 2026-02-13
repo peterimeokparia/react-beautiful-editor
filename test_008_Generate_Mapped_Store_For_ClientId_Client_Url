@@ -1,0 +1,152 @@
+yarn run v1.22.22
+$ jest --detectOpenHandles  --forceExit web_socket_manager.spec.test
+  console.log
+    connect DOMException {}
+
+      at EditorWebSocketManager.connect (src/operations/editorWebSocketManager/index.ts:139:15)
+
+  console.log
+    getInstance DOMException {}
+
+      at EditorWebSocketManager.getInstance (src/operations/editorWebSocketManager/index.ts:54:15)
+
+  console.log
+    error DOMException {}
+
+      at EditorWebSocketManagerTestHelper.arrange_Test_001_Singleton_Web_Socket_Connection_Created_A_Single_Instance (src/operations/editorWebSocketManager/tests/editorWebSocketManagerTestHelper/index.ts:49:25)
+
+  console.log
+    editorWebSocketManagerInstance [ [] ]
+
+      at src/operations/editorWebSocketManager/tests/web_socket_manager.spec.test.ts:99:21
+
+  console.log
+    after setting session data: connection error...
+
+      at Object.socket.onerror (src/operations/editorWebSocketManager/index.ts:126:21)
+
+  console.log
+    Attempting to reconnect WebSocket. Retry count...1: Max attempt: 3
+
+      at EditorWebSocketManager.reconnectWebSocket (src/operations/editorWebSocketManager/index.ts:321:19)
+
+  console.log
+    editorWebSocketManagerInstance [ [] ]
+
+      at src/operations/editorWebSocketManager/tests/web_socket_manager.spec.test.ts:128:21
+
+  console.log
+    WebSocket connection closed: 0
+
+      at Object.socket.onclose (src/operations/editorWebSocketManager/index.ts:131:21)
+
+  console.log
+    Attempting to reconnect WebSocket. Retry count...1: Max attempt: 3
+
+      at EditorWebSocketManager.reconnectWebSocket (src/operations/editorWebSocketManager/index.ts:321:19)
+
+  console.log
+    error Error: Property `generateClientId` does not exist in the provided object
+        at ModuleMocker.spyOn (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-mock/build/index.js:593:13)
+        at EditorWebSocketManagerTestHelper.arrange_Test_007_Generate_Websocket_Session_ClientId_Client_Url (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/src/operations/editorWebSocketManager/tests/editorWebSocketManagerTestHelper/index.ts:178:50)
+        at /Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/src/operations/editorWebSocketManager/tests/web_socket_manager.spec.test.ts:197:18
+        at Generator.next (<anonymous>)
+        at /Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/src/operations/editorWebSocketManager/tests/web_socket_manager.spec.test.ts:8:71
+        at new Promise (<anonymous>)
+        at __awaiter (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/src/operations/editorWebSocketManager/tests/web_socket_manager.spec.test.ts:4:12)
+        at Object.<anonymous> (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/src/operations/editorWebSocketManager/tests/web_socket_manager.spec.test.ts:187:78)
+        at Promise.finally.completed (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:1557:28)
+        at new Promise (<anonymous>)
+        at callAsyncCircusFn (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:1497:10)
+        at _callCircusTest (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:1007:40)
+        at _runTest (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:947:3)
+        at /Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:849:7
+        at _runTestsForDescribeBlock (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:862:11)
+        at _runTestsForDescribeBlock (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:857:11)
+        at run (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:761:3)
+        at runAndTransformResultsToJestFormat (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:1918:21)
+        at jestAdapter (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/runner.js:101:19)
+        at runTestInternal (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-runner/build/index.js:275:16)
+        at runTest (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-runner/build/index.js:343:7)
+
+      at EditorWebSocketManagerTestHelper.arrange_Test_007_Generate_Websocket_Session_ClientId_Client_Url (src/operations/editorWebSocketManager/tests/editorWebSocketManagerTestHelper/index.ts:190:21)
+
+  console.log
+    error Error: Property `generateClientId` does not exist in the provided object
+        at ModuleMocker.spyOn (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-mock/build/index.js:593:13)
+        at EditorWebSocketManagerTestHelper.arrange_Test_007_Generate_Websocket_Session_ClientId_Client_Url (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/src/operations/editorWebSocketManager/tests/editorWebSocketManagerTestHelper/index.ts:178:50)
+        at /Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/src/operations/editorWebSocketManager/tests/web_socket_manager.spec.test.ts:197:18
+        at Generator.next (<anonymous>)
+        at /Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/src/operations/editorWebSocketManager/tests/web_socket_manager.spec.test.ts:8:71
+        at new Promise (<anonymous>)
+        at __awaiter (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/src/operations/editorWebSocketManager/tests/web_socket_manager.spec.test.ts:4:12)
+        at Object.<anonymous> (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/src/operations/editorWebSocketManager/tests/web_socket_manager.spec.test.ts:187:78)
+        at Promise.finally.completed (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:1557:28)
+        at new Promise (<anonymous>)
+        at callAsyncCircusFn (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:1497:10)
+        at _callCircusTest (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:1007:40)
+        at _runTest (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:947:3)
+        at /Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:849:7
+        at _runTestsForDescribeBlock (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:862:11)
+        at _runTestsForDescribeBlock (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:857:11)
+        at run (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:761:3)
+        at runAndTransformResultsToJestFormat (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:1918:21)
+        at jestAdapter (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/runner.js:101:19)
+        at runTestInternal (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-runner/build/index.js:275:16)
+        at runTest (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-runner/build/index.js:343:7)
+
+      at src/operations/editorWebSocketManager/tests/web_socket_manager.spec.test.ts:212:21
+
+  console.log
+    error Error: Property `sessionStore` does not exist in the provided object
+        at ModuleMocker.spyOn (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-mock/build/index.js:593:13)
+        at EditorWebSocketManagerTestHelper.arrange_Test_008_Generate_Mapped_Store_For_ClientId_Client_Url (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/src/operations/editorWebSocketManager/tests/editorWebSocketManagerTestHelper/index.ts:207:43)
+        at /Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/src/operations/editorWebSocketManager/tests/web_socket_manager.spec.test.ts:228:18
+        at Generator.next (<anonymous>)
+        at /Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/src/operations/editorWebSocketManager/tests/web_socket_manager.spec.test.ts:8:71
+        at new Promise (<anonymous>)
+        at __awaiter (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/src/operations/editorWebSocketManager/tests/web_socket_manager.spec.test.ts:4:12)
+        at Object.<anonymous> (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/src/operations/editorWebSocketManager/tests/web_socket_manager.spec.test.ts:218:79)
+        at Promise.finally.completed (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:1557:28)
+        at new Promise (<anonymous>)
+        at callAsyncCircusFn (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:1497:10)
+        at _callCircusTest (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:1007:40)
+        at _runTest (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:947:3)
+        at /Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:849:7
+        at _runTestsForDescribeBlock (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:862:11)
+        at _runTestsForDescribeBlock (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:857:11)
+        at run (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:761:3)
+        at runAndTransformResultsToJestFormat (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:1918:21)
+        at jestAdapter (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/runner.js:101:19)
+        at runTestInternal (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-runner/build/index.js:275:16)
+        at runTest (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-runner/build/index.js:343:7)
+
+      at EditorWebSocketManagerTestHelper.arrange_Test_008_Generate_Mapped_Store_For_ClientId_Client_Url (src/operations/editorWebSocketManager/tests/editorWebSocketManagerTestHelper/index.ts:219:21)
+
+  console.log
+    error Error: Property `sessionStore` does not exist in the provided object
+        at ModuleMocker.spyOn (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-mock/build/index.js:593:13)
+        at EditorWebSocketManagerTestHelper.arrange_Test_008_Generate_Mapped_Store_For_ClientId_Client_Url (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/src/operations/editorWebSocketManager/tests/editorWebSocketManagerTestHelper/index.ts:207:43)
+        at /Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/src/operations/editorWebSocketManager/tests/web_socket_manager.spec.test.ts:228:18
+        at Generator.next (<anonymous>)
+        at /Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/src/operations/editorWebSocketManager/tests/web_socket_manager.spec.test.ts:8:71
+        at new Promise (<anonymous>)
+        at __awaiter (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/src/operations/editorWebSocketManager/tests/web_socket_manager.spec.test.ts:4:12)
+        at Object.<anonymous> (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/src/operations/editorWebSocketManager/tests/web_socket_manager.spec.test.ts:218:79)
+        at Promise.finally.completed (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:1557:28)
+        at new Promise (<anonymous>)
+        at callAsyncCircusFn (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:1497:10)
+        at _callCircusTest (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:1007:40)
+        at _runTest (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:947:3)
+        at /Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:849:7
+        at _runTestsForDescribeBlock (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:862:11)
+        at _runTestsForDescribeBlock (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:857:11)
+        at run (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:761:3)
+        at runAndTransformResultsToJestFormat (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/jestAdapterInit.js:1918:21)
+        at jestAdapter (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-circus/build/runner.js:101:19)
+        at runTestInternal (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-runner/build/index.js:275:16)
+        at runTest (/Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/node_modules/jest-cli/node_modules/jest-runner/build/index.js:343:7)
+
+      at src/operations/editorWebSocketManager/tests/web_socket_manager.spec.test.ts:243:21
+
+info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.

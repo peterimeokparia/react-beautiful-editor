@@ -1,0 +1,7 @@
+List of tests to write. !Must
+
+1. /Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/src/operations/editorSelectionNodeDecoratorManager/listeners
+2. /Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/src/helpers/nodeSelection/index.ts
+
+Track Edit Changes across multiple connected users.
+3. /Users/peterimeokparia/a-beautiful-collaborative-editor/react-beautiful-collaborative-editor/src/operations/editorParagraphNodeManager/listeners/editorParagraphNodeInputEventListener 

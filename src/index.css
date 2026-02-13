@@ -1,0 +1,404 @@
+:root {
+  /* --pseudo-cursor: |; */
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  max-width: 10vw;
+  max-width: 10vw;
+    /* max-width: 10vw;
+  width: 10vw;
+  max-height: 100vh; */
+}
+
+img.wrap-image {
+    float: left;
+    margin: 0 2000px 200px 2000px; /* Adjust margin values as needed (top right bottom left) */
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 100;
+  /* display:contents; */
+  /* place-items: center; */
+  /* min-width: 320px; */
+  width: 70px;
+  /* min-height: 100vh; */
+
+  max-width: 10vw;
+  max-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+[contenteditable="true"]:focus {
+  outline: none;
+}
+
+
+[contenteditable="true"]{
+  resize: none;
+}
+
+.medium-editor {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; /* Example font stack */
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333; /* Example text color */
+  padding: 15px; /* Example padding */
+}
+
+
+.medium-editor h1 { font-size: 2.2rem; margin-bottom: 20px; }
+.medium-editor h2 { font-size: 1.8rem; margin-bottom: 15px; }
+.medium-editor h3 { font-size: 1.4rem; margin-bottom: 10px; }
+
+
+.medium-editor p {
+  margin-bottom: 1em;
+}
+
+
+[contenteditable="true"]:focus {
+  outline: none;
+}
+
+
+[contenteditable="true"]{
+  resize: none;
+}
+
+
+#editor {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; /* Example font stack */
+  font-size: 26px;
+  line-height: 1.6;
+  color: #333; /* Example text color */
+  padding: 15px; /* Example padding */
+
+  /* font-size: 1rem; */
+  /* font-family: "Roboto", "Helvetica", "Arial", sans-serif; */
+  /* cursor: text; */
+  /* display: block; */
+  /* border: 2px solid lightsalmon; */
+
+  margin-top: 10px;
+  margin-left: 20px;
+  margin-right: 10px;
+  height: 80vh;
+  width: 95vw;
+  max-height: 100vh;
+  max-width: 100vw;
+  overflow-y: auto;
+
+  /* width: 500px;
+  max-width: 500px; */
+  /* text-align : justify; */
+
+  /* word-spacing: normal;
+  overflow-wrap: break-word;  */
+  /* width: 500px;
+  word-spacing: normal;
+  word-wrap: break-word; 
+  overflow-wrap: break-word; 
+  white-space: wrap;
+  text-wrap: wrap;
+  text-justify: distribute; */
+/* display: inline-block; */
+  /* display:inline-flexbox; */
+  /* justify-content: space-between; */
+  /* flex-direction: column; */
+}
+
+#editor > p {
+  /* #editor > p { */
+  /* width: 500px;
+  max-width: 500px; */
+  max-width: 100vw;
+  max-height: 100vh;
+  /* white-space: pre-wrap;
+  overflow-wrap: break-word; */
+  word-spacing: 1px;
+  /* overflow-wrap: break-word; */
+  /* text-align : justify;  */
+  /* content: url('https://picsum.photos/1'); */
+  /* border: 2px solid lightsalmon;
+  width: 500px; */
+  /* margin: 1em 0 !important; */
+  /* text-align: center !important; */
+  white-space: pre-wrap !important;
+  word-spacing: normal !important;
+  word-wrap: break-word !important;
+  overflow-wrap: break-word; 
+  text-wrap: wrap !important;
+  /* word-wrap: break-word; 
+  overflow-wrap: break-word; 
+  text-justify: distribute; */
+  /* text-align : justify;  */
+  /* word-spacing: normal;
+  text-justify: distribute; */
+  /* text-align : justify; */
+  line-height: 1.2; 
+/*   
+  word-spacing: normal;
+  overflow-wrap: break-word; */
+  /* text-align : justify; */
+}
+
+#firstParagraph:focus-visible {
+  outline: 2px solid crimson;
+  border-radius: 3px;
+}
+
+.upload-image-label {
+     display: inline-block;
+  background:#0450d5;
+  color: white;
+  line-height: 1.2;
+  padding: 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 5px;
+}
+
+.editor-paragraph-option-add-delete-btn-container {
+  display: inline-block;
+  height: 40px;
+  width: auto;
+  line-height: 1.2;
+  margin-left: 2vw;
+  background:whitesmoke;
+}
+
+.editor-paragraph-block-wrapper-add-btn {
+  background:#0450d5;
+  color: white;
+  line-height: 1.2;
+  padding: 5px;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 5px;
+  border: 2px solid black unset;
+}
+
+
+.editor-paragraph-block-wrapper-delete-btn {
+  background:red;
+  color: white;
+  line-height: 1.2;
+  padding: 5px;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 5px;
+  border: 2px solid black unset;
+}
+
+.input-label {
+    /* display: inline-block; */
+  background:#0450d5;
+  /* background:oklch(46.011% 0.14865 259.082); */
+  color: white;
+  line-height: 1.2;
+  padding: 5px;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 5px;
+  border: 2px solid black unset;
+
+  /* border: 2px solid lightsalmon; */
+  /* border-color: 'green'; */
+  /* border-width: 10px; */
+}
+
+/* .upload-image-label > input {
+  opacity: 0; 
+  width: 5px;
+} */
+
+/* https://github.com/niuware/mui-rte */
+/* https://codesandbox.io/p/sandbox/mui-rte-basic-ypfdo?file=%2Fsrc%2Fstyles.css */
+
+
+/* .katex-display { overflow: auto hidden } */
+
+/* .katex-display > .katex { white-space: normal } */
+/* Add space between broken lines: */
+/* .katex-display > .base { margin: 0.25em 0 } */
+/* Compensate by reducing space around display math */
+/* .katex-display { margin: 0.5em 0; } */
+ 
+
+/* .new-cursor {
+  /* inline-block Or inline-flex */
+  /* display: inline-block;  */
+  /* Adjust the cursor width */
+  /* width: 1px;  */
+
+/* Adjust the cursor height */
+  /* height: 1em;  */
+
+  /* background-color:red; Set the cursor color */
+
+  /* Add a blinking animation if desired */
+  /* animation: blink 1s infinite steps(1, start);  */
+  
+  /* Position the cursor absolutely within the paragraph */
+  /* position: absolute; 
+  z-index: 2000; */
+
+  /* Prevent the cursor from interfering with mouse events on the text */
+  /* pointer-events: none;  */
+/* }  */
+
+/* img {
+    margin-right: 10;
+    margin-left: 10;
+    padding-left: 10;    
+} */
+
+
+p {
+  /* width: 75vw!important; */
+  max-width: 83vw!important;
+  max-height: 100vh;
+  word-spacing: 1px;
+  white-space: pre-wrap !important;
+  word-spacing: normal !important;
+  word-wrap: break-word !important;
+  overflow-wrap: break-word; 
+  text-wrap: wrap !important;
+
+}
+
+p {
+
+  max-width: 100vw!important;
+  
+  /* max-width: 100vw;
+  max-height: 100vh;
+  word-spacing: 1px; */
+  /* display: block ; */
+  /* white-space: pre-wrap !important;
+  word-spacing: normal !important;
+  word-wrap: break-word !important;
+  overflow-wrap: break-word; 
+  text-wrap: wrap !important; */
+
+  /* content: var(--pseudo-cursor); */
+  /* 1 second duration, infinite loop */
+  /* animation: blink 1s infinite;  */
+
+  /* Ensures the cursor is inline with the text */
+  /* display: inline-block;  */
+  /* display: inline-block; */
+
+  /* Adjust width as needed */
+  /* width: 2px;  */
+
+  /* Cursor color */
+  /* background-color: #000;  */
+
+  /* Adjust spacing as needed */
+  /* margin-left: 2px;  */
+}
+
+p {
+  /* content: var(--pseudo-cursor); */
+  /* 1 second duration, infinite loop */
+  /* animation: blink 1s infinite;  */
+
+  /* Ensures the cursor is inline with the text */
+  /* Adjust width as needed */
+  /* width: 2px;  */
+
+  /* Cursor color */
+  /* background-color: #000;  */
+
+  /* Adjust spacing as needed */
+  /* margin-left: 2px;  */
+}
+
+@keyframes blink {
+  0% { opacity: 0; }
+  50% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+@keyframes blink {
+  0% {
+    opacity: 0;
+  } /* Start transparent */
+  50% {
+    opacity: 1;
+  } /* Visible */
+  100% {
+    opacity: 0;
+  } /* End transparent */
+}
+
+/* Or using background-color */
+@keyframes blink-bg {
+  0%,
+  100% {
+    background-color: transparent;
+  } /* Start & End transparent */
+  50% {
+    background-color: rgb(15 23 42); /* Visible */
+  }
+}
+
+.editor-paragraph-block-wrapper-delete-btn {
+  width: 10px;
+  height: 10px;
+  background-color: red;
+}

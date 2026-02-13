@@ -1,0 +1,378 @@
+
+/* Wobble Top */
+@-webkit-keyframes hvr-wobble-top {
+  16.65% {
+    -webkit-transform: skew(-12deg);
+    transform: skew(-12deg);
+  }
+  33.3% {
+    -webkit-transform: skew(10deg);
+    transform: skew(10deg);
+  }
+  49.95% {
+    -webkit-transform: skew(-6deg);
+    transform: skew(-6deg);
+  }
+  66.6% {
+    -webkit-transform: skew(4deg);
+    transform: skew(4deg);
+  }
+  83.25% {
+    -webkit-transform: skew(-2deg);
+    transform: skew(-2deg);
+  }
+  100% {
+    -webkit-transform: skew(0);
+    transform: skew(0);
+  }
+}
+@keyframes hvr-wobble-top {
+  16.65% {
+    -webkit-transform: skew(-12deg);
+    transform: skew(-12deg);
+  }
+  33.3% {
+    -webkit-transform: skew(10deg);
+    transform: skew(10deg);
+  }
+  49.95% {
+    -webkit-transform: skew(-6deg);
+    transform: skew(-6deg);
+  }
+  66.6% {
+    -webkit-transform: skew(4deg);
+    transform: skew(4deg);
+  }
+  83.25% {
+    -webkit-transform: skew(-2deg);
+    transform: skew(-2deg);
+  }
+  100% {
+    -webkit-transform: skew(0);
+    transform: skew(0);
+  }
+}
+.hvr-wobble-top {
+  display: inline-block;
+  vertical-align: middle;
+  -webkit-transform: perspective(1px) translateZ(0);
+  transform: perspective(1px) translateZ(0);
+  box-shadow: 0 0 1px rgba(0, 0, 0, 0);
+  -webkit-transform-origin: 0 100%;
+  transform-origin: 0 100%;
+  cursor: pointer;
+}
+.hvr-wobble-top:hover, .hvr-wobble-top:focus, .hvr-wobble-top:active {
+  -webkit-animation-name: hvr-wobble-top;
+  animation-name: hvr-wobble-top;
+  -webkit-animation-duration: 1s;
+  animation-duration: 1s;
+  -webkit-animation-timing-function: ease-in-out;
+  animation-timing-function: ease-in-out;
+  -webkit-animation-iteration-count: 1;
+  animation-iteration-count: 1;
+}
+
+/* Wobble Bottom */
+@-webkit-keyframes hvr-wobble-bottom {
+  16.65% {
+    -webkit-transform: skew(-12deg);
+    transform: skew(-12deg);
+  }
+  33.3% {
+    -webkit-transform: skew(10deg);
+    transform: skew(10deg);
+  }
+  49.95% {
+    -webkit-transform: skew(-6deg);
+    transform: skew(-6deg);
+  }
+  66.6% {
+    -webkit-transform: skew(4deg);
+    transform: skew(4deg);
+  }
+  83.25% {
+    -webkit-transform: skew(-2deg);
+    transform: skew(-2deg);
+  }
+  100% {
+    -webkit-transform: skew(0);
+    transform: skew(0);
+  }
+}
+@keyframes hvr-wobble-bottom {
+  16.65% {
+    -webkit-transform: skew(-12deg);
+    transform: skew(-12deg);
+  }
+  33.3% {
+    -webkit-transform: skew(10deg);
+    transform: skew(10deg);
+  }
+  49.95% {
+    -webkit-transform: skew(-6deg);
+    transform: skew(-6deg);
+  }
+  66.6% {
+    -webkit-transform: skew(4deg);
+    transform: skew(4deg);
+  }
+  83.25% {
+    -webkit-transform: skew(-2deg);
+    transform: skew(-2deg);
+  }
+  100% {
+    -webkit-transform: skew(0);
+    transform: skew(0);
+  }
+}
+.hvr-wobble-bottom {
+  display: inline-block;
+  vertical-align: middle;
+  -webkit-transform: perspective(1px) translateZ(0);
+  transform: perspective(1px) translateZ(0);
+  box-shadow: 0 0 1px rgba(0, 0, 0, 0);
+  -webkit-transform-origin: 100% 0;
+  transform-origin: 100% 0;
+  cursor: pointer;
+}
+.hvr-wobble-bottom:hover, .hvr-wobble-bottom:focus, .hvr-wobble-bottom:active {
+  -webkit-animation-name: hvr-wobble-bottom;
+  animation-name: hvr-wobble-bottom;
+  -webkit-animation-duration: 1s;
+  animation-duration: 1s;
+  -webkit-animation-timing-function: ease-in-out;
+  animation-timing-function: ease-in-out;
+  -webkit-animation-iteration-count: 1;
+  animation-iteration-count: 1;
+}
+
+/* Buzz */
+@-webkit-keyframes hvr-buzz {
+  50% {
+    -webkit-transform: translateX(3px) rotate(2deg);
+    transform: translateX(3px) rotate(2deg);
+  }
+  100% {
+    -webkit-transform: translateX(-3px) rotate(-2deg);
+    transform: translateX(-3px) rotate(-2deg);
+  }
+}
+@keyframes hvr-buzz {
+  50% {
+    -webkit-transform: translateX(3px) rotate(2deg);
+    transform: translateX(3px) rotate(2deg);
+  }
+  100% {
+    -webkit-transform: translateX(-3px) rotate(-2deg);
+    transform: translateX(-3px) rotate(-2deg);
+  }
+}
+.hvr-buzz {
+  display: inline-block;
+  vertical-align: middle;
+  -webkit-transform: perspective(1px) translateZ(0);
+  transform: perspective(1px) translateZ(0);
+  box-shadow: 0 0 1px rgba(0, 0, 0, 0);
+  cursor: pointer;
+}
+.hvr-buzz:hover, .hvr-buzz:focus, .hvr-buzz:active {
+  -webkit-animation-name: hvr-buzz;
+  animation-name: hvr-buzz;
+  -webkit-animation-duration: 0.15s;
+  animation-duration: 0.15s;
+  -webkit-animation-timing-function: linear;
+  animation-timing-function: linear;
+  -webkit-animation-iteration-count: infinite;
+  animation-iteration-count: infinite;
+}
+
+/* Rectangle In */
+.hvr-rectangle-in {
+  display: inline-block;
+  vertical-align: middle;
+  -webkit-transform: perspective(1px) translateZ(0);
+  transform: perspective(1px) translateZ(0);
+  box-shadow: 0 0 1px rgba(0, 0, 0, 0);
+  position: relative;
+  background: #2098D1;
+  -webkit-transition-property: color;
+  transition-property: color;
+  -webkit-transition-duration: 0.3s;
+  transition-duration: 0.3s;
+  cursor: pointer;
+}
+.hvr-rectangle-in:before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #e1e1e1;
+  -webkit-transform: scale(1);
+  transform: scale(1);
+  -webkit-transition-property: transform;
+  transition-property: transform;
+  -webkit-transition-duration: 0.3s;
+  transition-duration: 0.3s;
+  -webkit-transition-timing-function: ease-out;
+  transition-timing-function: ease-out;
+}
+.hvr-rectangle-in:hover, .hvr-rectangle-in:focus, .hvr-rectangle-in:active {
+  color: white;
+}
+.hvr-rectangle-in:hover:before, .hvr-rectangle-in:focus:before, .hvr-rectangle-in:active:before {
+  -webkit-transform: scale(0);
+  transform: scale(0);
+}
+
+.material-symbols-outlined {
+  font-variation-settings:
+  'FILL' 1,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 48
+}
+
+.image-container {
+  position: relative; /* Essential for positioning the overlay */
+
+  /* Helps container wrap the image size */
+  display: inline-block; 
+  /* vertical-align: middle; */
+    /* display: block; */
+    width: '2000px';
+    height: '100px'; 
+    /* margin: '3000' !important; */
+    float: left;  
+}
+
+.image-container img {
+  /* Removes extra space below the image */
+  /* display: block;  */
+   /* width: '200px';
+    height: '200px';  */
+  display: block; 
+  width: 100%;
+  height: auto;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* Black overlay with 50% opacity */
+  /* background-color: rgba(0, 0, 0, 0.5);  */
+  color: white; /* Style for potential text inside the overlay */
+  /* Optional: Center the content inside the overlay */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 1; /* Initially visible, set to 0 for a hover effect */
+  transition: opacity 0.3s ease; /* Smooth transition for hover effects */
+}
+
+.overlay-top {
+  position: absolute;
+  z-index: 1;
+  top: -30%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* Black overlay with 50% opacity */
+  /* background-color: rgba(0, 0, 0, 0.5);  */
+  color: white; /* Style for potential text inside the overlay */
+  /* Optional: Center the content inside the overlay */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 1; /* Initially visible, set to 0 for a hover effect */
+  transition: opacity 0.3s ease; /* Smooth transition for hover effects */
+}
+
+.overlay-middle {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* Black overlay with 50% opacity */
+  /* background-color: rgba(0, 0, 0, 0.5);  */
+  color: white; /* Style for potential text inside the overlay */
+  /* Optional: Center the content inside the overlay */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 1; /* Initially visible, set to 0 for a hover effect */
+  transition: opacity 0.3s ease; /* Smooth transition for hover effects */
+}
+
+.overlay-background {
+  height: auto !important;
+  width: auto !important;
+  /* background-color: rgba(22, 0, 168, 0.881); */
+  /* background-color: rgba(0, 0, 0, 0.5);  */
+}
+
+.overlay-bottom {
+  position: absolute;
+  z-index: 1;
+  top: 30%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* Black overlay with 50% opacity */
+  /* background-color: rgba(0, 0, 0, 0.5);  */
+  color: white; /* Style for potential text inside the overlay */
+  /* Optional: Center the content inside the overlay */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 1; /* Initially visible, set to 0 for a hover effect */
+  transition: opacity 0.3s ease; /* Smooth transition for hover effects */
+}
+
+/* keep */
+.overlay-menu {
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* Black overlay with 50% opacity */
+  /* background-color: rgba(0, 0, 0, 0.5);  */
+  color: white; /* Style for potential text inside the overlay */
+  /* Optional: Center the content inside the overlay */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 1; /* Initially visible, set to 0 for a hover effect */
+  transition: opacity 0.3s ease; /* Smooth transition for hover effects */
+}
+
+.overlay-text {
+  position: absolute;
+  /* top: 10; */
+  left: 0;
+  width: 100%;
+  /* height: 100%; */
+  background-color: rgba(0, 0, 0, 0.5); /* Black overlay with 50% opacity */
+  color: white; /* Style for potential text inside the overlay */
+  /* Optional: Center the content inside the overlay */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 1; /* Initially visible, set to 0 for a hover effect */
+  transition: opacity 0.3s ease; /* Smooth transition for hover effects */
+}
+
+/* Optional: Make the overlay appear on hover */
+.image-container:hover .overlay {
+  opacity: 0.8;
+}

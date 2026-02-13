@@ -1,0 +1,116 @@
+ // handle edge case(s) for file upload failure
+    async handleFileSelection(
+      event: ChangeEvent<HTMLInputElement>,
+      parentBlock:(IParagraphBlock | IMultipleChoiceParagraphBlock), 
+      clickEventData: IMessageData,
+      childBlock?: (IMultipleChoice | undefined),
+    ) {
+      try {
+          if ( !event ) throw Error('fileupload input event is not defined');
+          if ( !event?.target?.files ) throw Error('Files is not defined!');
+
+          if ( parentBlock ) {
+            this.parentBlock = parentBlock;
+          }
+
+          if ( childBlock ) {
+            this.childBlock = childBlock;
+          }
+
+          const files = event?.target?.files;
+          if ( !files || files?.length === 0 ) throw Error('There are no defined files!');
+
+          const selectedFiles = Array.from(event?.target?.files)?.map( file => { return file; });
+          if (!selectedFiles || !selectedFiles[0] || selectedFiles?.length ===0) return;
+
+          this.fileCollection = selectedFiles;
+
+          const parentSpan = document.createElement('span');
+          parentSpan.id = 'parentSpanID';
+
+          selectedFiles.forEach((file, index) => {
+
+              const reader = new FileReader();
+              if ( !reader ) throw Error('reader is not defined!');
+
+              reader.onload = ( e: ProgressEvent<FileReader> ) => {
+                  const src = e?.target?.result as string;
+                  console.log('onload', e, src, file?.name + '...loaded')
+                  // const src = files[0]?.name;                
+                  if ( !src ) throw Error('src is not defined!');
+
+                  const id = crypto.randomUUID();
+                  const imageBlock = this._media?.generateMediaBlock(
+                    this._parentBlock!,
+                    id,
+                    src,
+                    file.name
+                  );
+
+                  console.log('imageblockname', imageBlock?.caption, imageBlock?.alt)
+
+                  if ( !imageBlock ) throw Error('imageBlock is not defined!');
+
+                  this._media?.insertMediaFileAtCursorPosition( 
+                    imageBlock,
+                    clickEventData!,
+                    parentSpan,
+                    index,
+                    selectedFiles!.length
+                  );
+              };
+
+              reader.onerror = (error: any) => {
+                console.error('FileReader error: ', error);
+                throw error;
+              };
+
+              // Start reading the file
+              // Use readAsDataURL for image sources, or readAsText for text files
+              reader.readAsDataURL(file)
+
+          });
+
+          event.target.value = ''; 
+
+      
+            
+
+          //   const reader = new FileReader();
+          //   if ( !reader ) throw Error('reader is not defined!');
+
+          //   reader.onload = ( e: ProgressEvent<FileReader> ) => {
+          //       const src = e?.target?.result as string;
+          //       console.log('onload', e, src)
+          //       // const src = files[0]?.name;                
+          //       if ( !src ) throw Error('src is not defined!');
+          //       // const imageBlock = media?.generateMediaBlock(
+          //       //   this._parentBlock!,
+          //       //   this._childBlock!,
+          //       //   this._fileId!,
+          //       //   src,
+          //       //   this._caption,
+          //       //   this._alt
+          //       // );
+
+          //       // if ( !imageBlock ) throw Error('imageBlock is not defined!');
+
+          //       // media?.insertMediaFileAtCursorPosition(
+          //       //   clickEventData!, 
+          //       //   imageBlock
+          //       // );
+          //   };
+
+          //   reader.onerror = (error: any) => {
+          //     console.error('FileReader error: ', error);
+          //     throw error;
+          //   };
+
+          // // Start reading the file
+          // // Use readAsDataURL for image sources, or readAsText for text files
+          // reader.readAsDataURL(files[0])
+      } catch (error) {
+        console.log('error');
+        throw error;
+      }
+    };

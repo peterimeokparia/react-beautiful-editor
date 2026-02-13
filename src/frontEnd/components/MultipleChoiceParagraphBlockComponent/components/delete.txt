@@ -1,0 +1,101 @@
+import type { MultipleChoiceParagraphBlock, BlockType, MultipleChoice } from "../../types";
+import { memo, useReducer, useRef } from "react";
+import { EditorMultipleChoiceActionEnum } from "../../enums";
+import { editorBlockReducer, updateMultipleChoiceOptionBlockHtml, addMultipleChoiceOptionBlock } from "../../frontEnd/store/features/editorReducerSlice";
+import { initialBlocks } from "../EditorComponent/helpers/paragraphBlock";
+
+export interface MultipleChoiceBlockProps {
+  block: MultipleChoiceParagraphBlock;
+  choice: MultipleChoice;
+  choiceIndex: number;
+  handleChoiceInputChange: (content: string) => void;
+  updateChoice: ( id: string, choice: string ) => void;
+//   choiceOnChange: (id: string, questionId: string, updates: Partial<MultipleChoiceParagraphBlock>) => void;
+  addNewMultipleChoiceOption: ( id: string ) => void; 
+//   onEnter: (id: string, tag: BlockType) => void;
+  onDelete: () => void;
+  index?: number;
+};
+
+const MultipleChoiceOptionComponent: React.FC<MultipleChoiceBlockProps> = memo<MultipleChoiceBlockProps>(({ ...props }) => {
+  const [ _blocks, dispatch ] = useReducer( editorBlockReducer, initialBlocks );
+
+   const {
+        block, choice, onInput, onChange, addNewMultipleChoiceOption, onDelete, index
+   } = props;
+
+  let questionBlockIndex = index; 
+
+  const editorRef = useRef<HTMLParagraphElement | null >( null );
+
+  const handleInputChange = (evt: any) => {  
+    onChange( block.id, (evt.target as unknown as HTMLParagraphElement)?.textContent);
+  };
+
+  const handleChoiceInputChange = (html: string) => {  
+    // let html = (evt.target as unknown as HTMLParagraphElement)?.textContent;
+    dispatch( updateMultipleChoiceOptionBlockHtml( { type: EditorMultipleChoiceActionEnum.UpdateChoiceHtml, optionBlock: { questionId: block?.questionId, id: block?.id, html }  } ) );
+  };
+
+//   const updateChoice = (choiceId: string, text: string) => {
+//     const questionId = block?.questionId;
+//     const updatedChoices = block.choices.map(choice =>
+//       choice.id === choiceId ? { ...choice, text } : choice
+//     );
+//     choiceOnChange(choiceId, questionId, { choices: updatedChoices });
+//   };
+
+//   const handleKeyDown = (event: React.KeyboardEvent<HTMLElement>) => {
+//     if (event.key === 'Enter') {
+//         event.preventDefault();
+//         event.stopPropagation();
+//         onEnter(block.id, 'p');
+//     }
+//   };
+
+//   const addNewMultipleChoiceOption = ( index: number ) => {
+//     let newOption: MultipleChoice = {
+//       id: crypto.randomUUID(),
+//       questionId: block?.questionId, 
+//       content: 'Write option text here!', 
+//       isCorrect: false
+//     };
+
+//     dispatch( addMultipleChoiceOptionBlock( { type: EditorMultipleChoiceActionEnum.AddChoice, optionBlock: { index, editorBlock: {...block, index: questionBlockIndex  }, optionBlock: newOption } } ))
+//   }
+
+  return (
+    <div id={block.id} className={`editor-block multiple-choice-block ${block.tag}`} style={{ border: '2px solid #000', padding: '15px' }}> 
+      {
+        <div key={choice.id} style={{ display: 'flex', alignItems: 'center', marginBottom: '5px' }}>
+          <input
+            type="radio"
+            name={`choice-${block.id}`}
+            checked={choice.isCorrect}
+            onChange={(e) => updateChoice(choice.id, e.target.value)}
+          />
+          {/* <input
+            type="text"
+            value={choice.content}
+            onChange={(e) => updateChoice(choice.id, e.target.value)}
+            style={{ marginLeft: '5px', flexGrow: 1 }}
+          /> */}
+          <p id={choice.id}  
+            contentEditable={true}
+            onInput={evt => handleChoiceInputChange( (evt.target as unknown as HTMLParagraphElement)?.textContent )}
+            suppressContentEditableWarning={true}
+            // onKeyDown={() => addNewMultipleChoiceOption(index)}
+            // style={{ border: '1px solid #ccc', padding: '8px', minHeight: '1em' }}
+            style={{ border: '2px solid #000', padding: '15px' }}
+          /> 
+          <button onClick={() => addNewMultipleChoiceOption(index)}> + </button>
+           <button onClick={onDelete}>Delete Multiple Choice</button>
+        </div>
+        }
+      {/* <button onClick={addNewMultipleChoiceOption}>Add Multiple Choice Option</button> */}
+      {/* <button onClick={onDelete}>Delete Multiple Choice</button> */}
+    </div>
+  );
+});
+
+export default MultipleChoiceOptionComponent;

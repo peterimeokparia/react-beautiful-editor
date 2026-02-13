@@ -1,0 +1,287 @@
+// import { render, screen, fireEvent } from '@testing-library/react';
+// import { getByTestId, waitFor } from '@testing-library/dom';
+// import { block } from '../../../ParagraphBlockComponent/tests/helpers';
+import { FileUploadTestHelper } from './fileUploadTestHelper';
+import userEvent from '@testing-library/user-event';
+
+// import user from '@testing-library/user-event';
+// import MultipleChoiceParagraphBlockComponent from '..';
+// import FileUpload from '..';
+import '@testing-library/jest-dom';
+
+
+describe('Handle file upload', () => {
+
+   it('handles single media file upload', async () => {
+
+    const {
+        // parentBlock,
+        // fileInput, 
+        imageFile,
+        //fileUphold,
+        fileInput,
+       // triggerOnLoad
+        // mockFileReader,
+        // media
+    } = await new FileUploadTestHelper().arrange_Handles_Single_Media_File_Upload();
+
+
+    // Create the mock event
+    const mockChangeEvent: React.ChangeEvent<HTMLInputElement> = {
+      target: {
+        value: 'test-source-file-name-value',
+        result: 'test-source-file-name-value',
+        files: [imageFile]
+      },
+      // Add other methods/properties if they are used in your code
+      // e.g., preventDefault: jest.fn(),
+    } as unknown as React.ChangeEvent<HTMLInputElement>;
+
+    // const mockResult = 'data:image/png;base64,mockdata';
+    // triggerOnLoad(mockResult, 'test.png');
+
+    console.log('input', fileInput?.id)
+    const file = new File(['hello'], 'hello.jpeg', { type: 'image/jpeg' });
+  //const isSucces = await fileUphold.handleSingleFileChange( mockChangeEvent );
+   await userEvent.upload(fileInput!, file);
+
+// import React from 'react';
+// import { render, screen, fireEvent } from '@testing-library/react';
+// // userEvent is often preferred for more realistic interactions, but fireEvent works for simple change events
+// import userEvent from '@testing-library/user-event'; 
+
+// // Assume this is your React component that renders the input
+// const FileUploadComponent = () => {
+//   const handleChange = (event: React.ChangeEvent<HTMLInputElement>) => {
+//     const files = event.target.files;
+//     if (files && files.length > 0) {
+//       console.log('File uploaded:', files[0].name);
+//       // You would typically lift this state up or handle the file here
+//     }
+//   };
+
+//   return (
+//     <input 
+//       id="file-upload-input" 
+//       type="file" 
+//       accept="image/*, video/*" 
+//       onChange={handleChange} 
+//     />
+//   );
+// };
+
+// Test file: FileUploadComponent.test.tsx
+// describe('FileUploadComponent', () => {
+//   it('handles file upload correctly', async () => {
+    // render(<FileUploadComponent />);
+    
+    // // 1. Get the input element
+    // const inputEl = screen.getByTestId('file-upload-input') as HTMLInputElement;
+
+    // // 2. Create a mock file
+    // const file = new File(['hello'], 'hello.png', { type: 'image/png' });
+
+    // // 3. Simulate user selecting the file.
+    // // userEvent.upload is the recommended way for file inputs
+    // await userEvent.upload(inputEl, file);
+
+    // // 4. Assertions
+    // // Check if the input element has the file in its files list
+    // expect(inputEl.files).toHaveLength(1);
+    // expect(inputEl.files![0].name).toBe('hello.png');
+    // expect(inputEl.files![0].type).toBe('image/png');
+    
+    // You might also check if an internal function was called, if you used a mock function
+//   });
+// });
+
+  // fileInput?.click();
+
+  //fireEvent.change(fileInput!, { target: { files: [imageFile] } });
+
+    // await userEvent.upload(fileInput!, imageFile);
+    
+ 
+    // const isSucces = fileUphold.handleSingleFileChange( mockChangeEvent );
+
+    // userEvent.upload(fileInput!, imageFile);
+
+    // await waitFor(() => {
+    
+    //       expect( isSucces ).toBe( true );
+    //             // const resultEditsState = textEditsManager.editorCurrentAuthorEditorState[0];
+    //             // const editsStateValidation = editorCurrentAuthorEditorStateValidator[0];
+    
+    //             // const resultEdits = textEditsManager.editorCurrentAuthorEditorState[0]?.edits;
+    //             // const editsValidation = editorCurrentAuthorEditorStateValidator[0]?.edits;
+                
+    //             // expect( addNewTextEditMock ).toHaveBeenCalled();
+    //             // expect( addNewTextEditMock ).toHaveBeenCalledTimes( 1 );
+    //             // expect( mockIsEditOperation ).toHaveBeenCalledTimes( 1 );
+    //             // expect( resultEditsState ).toStrictEqual( editsStateValidation );
+    //             // expect( resultEdits ).toStrictEqual( editsValidation );    
+    //   });
+    // fireEvent.input(fileInput!, { target: { files: [imageFile] } });
+    // fileInput?.click();
+    // fileInput?.click();
+
+  // expect( isSucces ).toBe( true );
+
+  //   const multipleChoiceParagraphBlock: MultipleChoiceParagraphBlock = {
+  //     id: '001',
+  //     tag: 'multipleChoiceParagraph',
+  //     questionId: '001',
+  //     content: 'Say something...',
+  //     index: 0,
+  //     choices: [{
+  //       id: 'choiceId',
+  //       content: 'choice content',
+  //       questionId: '001',
+  //       isChecked: false,
+  //       isCorrect: false
+  //     }]
+  //   };
+
+  //   const index = 0;
+  //   const onChange = jest.fn();
+  //   const handleKeyDown = jest.fn(); 
+  //   const onMouseDown = jest.fn();
+  //   const onMouseUp = jest.fn();
+  //   const onDelete = jest.fn();
+  //   const choiceOnChange = jest.fn();
+  //   const addMultipleChoiceOption = jest.fn();
+  //   const handleMultipleChoiceHtmlChange = jest.fn();
+
+  //   const props: MultipleChoiceBlockProps  = { 
+  //     block: multipleChoiceParagraphBlock, 
+  //     index, 
+  //     handleKeyDown,
+  //     onMouseDown,
+  //     onMouseUp,
+  //     onChange, 
+  //     onDelete,
+  //     choiceOnChange, 
+  //     addMultipleChoiceOption,
+  //     handleMultipleChoiceHtmlChange
+  //   };
+
+  //   render( <MultipleChoiceParagraphBlockComponent { ...props } /> );
+  //   const paragraphBlock = screen.getByTestId('paragraph-block');
+  //   expect(paragraphBlock).toBeInTheDocument();
+  //   expect(paragraphBlock).toHaveTextContent('Say something...');
+
+  });
+
+
+  it.skip('handle multiple file upload', () => {
+
+    // const multipleChoiceParagraphBlock: MultipleChoiceParagraphBlock = {
+    //   id: '001',
+    //   tag: 'multipleChoiceParagraph',
+    //   questionId: '001',
+    //   content: 'Say something...',
+    //   index: 0,
+    //   choices: [{
+    //     id: 'choiceId',
+    //     content: 'choice content',
+    //     questionId: '001',
+    //      isChecked: false,
+    //     isCorrect: false
+    //   }]
+    // };
+
+    // const index = 0;
+    // const onChange = jest.fn();
+    // const handleKeyDown = jest.fn(); 
+    // const onMouseDown = jest.fn();
+    // const onMouseUp = jest.fn();
+    // const onDelete = jest.fn();
+    // const choiceOnChange = jest.fn();
+    // const addMultipleChoiceOption = jest.fn();
+    // const handleMultipleChoiceHtmlChange = jest.fn();
+
+    // const props = { 
+    //   block: multipleChoiceParagraphBlock, 
+    //   index, 
+    //   onChange, 
+    //   handleKeyDown,
+    //   onMouseDown,
+    //   onMouseUp,
+    //   onDelete,
+    //   choiceOnChange, 
+    //   addMultipleChoiceOption,
+    //   handleMultipleChoiceHtmlChange
+    // };
+    
+    // render( <MultipleChoiceParagraphBlockComponent { ...props } /> );
+    // const paragraphBlock = screen.getByTestId('paragraph-block');
+    // const newContent = 'Updated content';    
+    // // Workaround for JSDOM limitation: set innerHTML directly and fire input event
+    // fireEvent.input(paragraphBlock, { target: { innerHTML: newContent } });
+
+    // expect(onChange).toHaveBeenCalledTimes(1);
+    // expect(onChange).toHaveBeenCalledWith("001", "Updated content");
+    // expect(paragraphBlock).toHaveTextContent(newContent);
+  });
+
+
+  // it('insert content on file upload', async () => {
+
+  //   const parentBlock = block;
+  //   const childBlock = block;
+  //   const onClickFileUpload = jest.fn();
+  //   const onContentUpload = jest.fn();
+    
+  //   const fileContent = ;
+  //   const mockFile = new File([fileContent], 'testImage.jpeg', { type: 'image/plain' });
+
+  //   const fileUpload = new FileUpload();
+
+  //   // const clickUser = user.setup();
+
+  //   // const multipleChoiceParagraphBlock: MultipleChoiceParagraphBlock = {
+  //   //   id: '001',
+  //   //   tag: 'multipleChoiceParagraph',
+  //   //   questionId: '001',
+  //   //   content: 'Say something...',
+  //   //   index: 0,
+  //   //   choices: []
+  //   // };
+
+  //   // const index = 0;
+  //   // const onChange = jest.fn();
+  //   // const handleKeyDown = jest.fn(); 
+  //   // const onMouseDown = jest.fn();
+  //   // const onMouseUp = jest.fn();
+  //   // const onDelete = jest.fn();
+  //   // const choiceOnChange = jest.fn();
+  //   // const addMultipleChoiceOption = jest.fn();
+  //   // const handleMultipleChoiceHtmlChange = jest.fn();
+
+  //   // const props = { 
+  //   //   block: multipleChoiceParagraphBlock, 
+  //   //   index, 
+  //   //   onChange, 
+  //   //   handleKeyDown,
+  //   //   onMouseDown,
+  //   //   onMouseUp,
+  //   //   onDelete,
+  //   //   choiceOnChange, 
+  //   //   addMultipleChoiceOption,
+  //   //   handleMultipleChoiceHtmlChange
+  //   // };
+    
+  //   // render( <MultipleChoiceParagraphBlockComponent { ...props } /> );
+  //   // const addNewInputOptionButton = screen.getByTestId('add-new-input-option-radio-btn');
+  //   // // Workaround for JSDOM limitation: set innerHTML directly and fire input event
+  //   // await clickUser.click(addNewInputOptionButton);
+
+  //   // const mainDiv = screen.getByTestId('main-div');
+  //   // const radioButtonOptionExists = mainDiv.querySelector('input[name="choice-001"]');
+  //   // expect(radioButtonOptionExists !== undefined).toBe(true);
+  //   // expect((radioButtonOptionExists as HTMLInputElement)?.name).toStrictEqual('choice-001');
+  //   // expect(addNewInputOptionButton !== undefined).toBe(true);
+  //   // expect(mainDiv).toHaveClass('editor-block multiple-choice-block multipleChoiceParagraph');
+  // });
+
+});

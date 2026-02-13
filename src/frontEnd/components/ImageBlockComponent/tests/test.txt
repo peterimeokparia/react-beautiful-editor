@@ -1,0 +1,4 @@
+Needs test that goes to the redux store 
+Needs test to update the image block
+I need to set up a fake store provider for the components under test
+Needs a snapshot test for each component under test

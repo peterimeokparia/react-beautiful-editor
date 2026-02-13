@@ -1,0 +1,11 @@
+.editor-load {
+  position: absolute;
+  top: 50%;  
+  width: 100vw;
+  /* border: 1px solid grey; */
+  /* background-image: linear-gradient(to left, violet, red, white, green, yellow, orange, red); */
+}
+
+.editor-linearBar {
+  background-image: linear-gradient(to left, violet, red, white, green, yellow, orange, red);
+}

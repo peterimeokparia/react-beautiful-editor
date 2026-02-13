@@ -1,0 +1,234 @@
+//  it('Test_002_Add_A_Button_To_Add_New_Multiple_Choice_Paragraph_Radio_Button_To__Parent_Paragraph_Radio_Btn_Group_Container', async () => { 
+
+        // const {
+
+        //     editor, 
+        //     messageData,
+        //     // mockHandleRadioButtonGroup,
+        //     multipleChoiceParagraphNode,
+        //     document
+
+        // } = new MultipleChoiceParagraphNodeTestHelper()
+        //     .arrange_Test_002_Add_A_New_Multiple_Choice_Paragraph_Radio_Button_Group_To_Parent_Paragraph();
+
+        //      const user = userEvent.setup();
+
+
+        // // const multipleChoiceParagraphNode = new MultipleChoiceParagraphNode( 
+        // //     editor, 
+        // //     messageData?.multipleChoiceParagraphNodeProps! 
+        // // );
+
+        // multipleChoiceParagraphNode.addParagraphNode();
+
+        // // 'multiple-choice-paragraph-add-new-radio-grp-btn1'
+
+
+        // const props = messageData?.multipleChoiceParagraphNodeProps!;
+        // const nodeTest = document.getElementById(props?.paragraphNodeId)
+  
+        // console.log('nodeTest', document, nodeTest)
+
+        // // multipleChoiceParagraphNodeAddNewSelectionControlButtonGrpId: 'multiple-choice-paragraph-add-new-selection-grp-btn1',
+
+
+        // const testButton = 'multiple-choice-paragraph-add-new-radio-grp-btn1';
+
+        //   const testButton2 = 'multiple-choice-paragraph-add-new-selection-grp-btn1';
+
+     
+        // const buttonExists = document.getElementById(testButton);
+        //  const buttonExists2 = document.getElementById(testButton2);
+
+
+        //    console.log('testbuttons', buttonExists, buttonExists2 )
+
+        // if ( buttonExists ) {
+
+        //     // buttonExists.click();
+
+        //      await user.click( buttonExists );
+
+        //     console.log('button exists')
+
+
+        //     const mockHandleRadioButtonGroup = jest.spyOn(multipleChoiceParagraphNode, 'handleRadioButtonGroup' as any);
+
+        //     console.log(mockHandleRadioButtonGroup.mock.calls, mockHandleRadioButtonGroup?.mock?.calls[0])
+
+
+        //          await waitFor(() => {
+
+                         
+        //                 //expect(screen.get(/welcome, alice/i)).toBeInTheDocument();
+
+        //                     expect(mockHandleRadioButtonGroup).toHaveBeenCalled();
+        //                     expect(mockHandleRadioButtonGroup).toHaveBeenCalledTimes( 1 );
+
+                 
+        //         });
+            
+        // }
+
+
+
+
+        //  it('Test_002_Add_A_Button_To_Add_New_Multiple_Choice_Paragraph_Radio_Button_To__Parent_Paragraph_Radio_Btn_Group_Container', async () => { 
+
+        // const {
+
+        //     editor, 
+        //     messageData,
+        //     // mockHandleRadioButtonGroup,
+        //     multipleChoiceParagraphNode,
+        //     document
+
+        // } = new MultipleChoiceParagraphNodeTestHelper()
+        //     .arrange_Test_002_Add_A_New_Multiple_Choice_Paragraph_Radio_Button_Group_To_Parent_Paragraph();
+
+        //      const user = userEvent.setup();
+
+
+        // // const multipleChoiceParagraphNode = new MultipleChoiceParagraphNode( 
+        // //     editor, 
+        // //     messageData?.multipleChoiceParagraphNodeProps! 
+        // // );
+
+        // multipleChoiceParagraphNode.addParagraphNode();
+
+        // // 'multiple-choice-paragraph-add-new-radio-grp-btn1'
+
+
+        // const props = messageData?.multipleChoiceParagraphNodeProps!;
+        // const nodeTest = document.getElementById(props?.paragraphNodeId)
+  
+        // console.log('nodeTest', document, nodeTest)
+
+        // const testButton = 'multiple-choice-paragraph-add-new-radio-grp-btn1';
+
+        // const buttonExists = document.getElementById(testButton);
+        // if ( buttonExists ) {
+
+        //     // buttonExists.click();
+
+        //      await user.click( buttonExists );
+
+        //     console.log('button exists')
+
+
+        //     const mockHandleRadioButtonGroup = jest.spyOn(multipleChoiceParagraphNode, 'handleRadioButtonGroup' as any);
+
+        //     console.log(mockHandleRadioButtonGroup.mock.calls, mockHandleRadioButtonGroup?.mock?.calls[0])
+
+
+        //          await waitFor(() => {
+
+                         
+        //                 //expect(screen.get(/welcome, alice/i)).toBeInTheDocument();
+
+        //                     expect(mockHandleRadioButtonGroup).toHaveBeenCalled();
+        //                     expect(mockHandleRadioButtonGroup).toHaveBeenCalledTimes( 1 );     
+        //         });
+            
+
+        // }
+
+    //    //  if ( multipleChoiceParagraphNodeOneAddRadioButton ) {
+
+    //    //multiple-choice-paragraph-add-new-radio-grp-btn1
+    //         const button = screen.getByTestId('multiple-choice-custom-radio-button-add');
+
+    //         if ( button ) {
+
+    //                console.log('@@@multipleChoiceParagraphNodeOneAddRadioButton button')
+
+    //               // button.click()
+
+    //                await user.click( button );
+    //             //    await user.dblClick( button );
+    //             //    await user.tripleClick( button );
+
+    //                 await waitFor(() => {
+
+    //                     console.log('await', button)
+    //                     //expect(screen.get(/welcome, alice/i)).toBeInTheDocument();
+
+    //                         expect(mockHandleRadioButtonGroup).toHaveBeenCalled();
+    //                         expect(mockHandleRadioButtonGroup).toHaveBeenCalledTimes( 1 );
+
+    //                 });
+    //         }
+    //    //  }
+
+
+
+        // const props = messageData?.multipleChoiceParagraphNodeProps!;
+//const multipleChoiceParagraphNodeOne = document?.getElementById( props?.paragraphNodeId );
+//const multipleChoiceParagraphNodeOneAddRadioButton = document.getElementById( props.radio.multipleChoiceParagraphNodeAddNewSelectionControlButtonGrpId );
+        // const button = screen.getByTestId('multiple-choice-custom-radio-button-add');
+
+   //  expect((multipleChoiceParagraphNodeOne)?.id).toStrictEqual( props?.paragraphNodeId );
+    // expect((multipleChoiceParagraphNodeOneAddRadioButton)?.id).toStrictEqual( props?.radio.multipleChoiceParagraphNodeAddNewSelectionControlButtonGrpId );
+        // expect(button !== undefined).toBe( true );
+//expect(mockHandleRadioButtonGroup).toHaveBeenCalled();
+//expect(mockHandleRadioButtonGroup).toHaveBeenCalledTimes(1);
+
+//     it.skip('Test_003_Add_A_New_Multiple_Choice_Paragraph_Radio_Button_Group_To_Parent_Paragraph', async () => { 
+
+//         const {
+
+//             editor, 
+//             messageData,
+//             // mockHandleRadioButtonGroup
+
+//         } = new MultipleChoiceParagraphNodeTestHelper()
+//             .arrange_Test_002_Add_A_New_Multiple_Choice_Paragraph_Radio_Button_Group_To_Parent_Paragraph();
+
+//         const user = userEvent.setup();
+
+//         const multipleChoiceParagraphNode = new MultipleChoiceParagraphNode( 
+//             editor, 
+//             messageData?.multipleChoiceParagraphNodeProps! 
+//         );
+
+//         multipleChoiceParagraphNode.addParagraphNode();
+
+//         const props = messageData?.multipleChoiceParagraphNodeProps!;
+//         const multipleChoiceParagraphNodeOne = document?.getElementById( props?.paragraphNodeId );
+//         const multipleChoiceParagraphNodeOneAddRadioButton = document.getElementById( props.radio.multipleChoiceParagraphNodeAddNewSelectionControlButtonGrpId );
+//         // const multipleChoiceRadioButtonGroup = document.getElementById( props.radio.multipleChoiceParagraphNodeSelectionControlButtonGroupContainerId)
+
+//         // const button = screen.getByTestId('multiple-choice-custom-radio-button-add');
+
+//         if ( multipleChoiceParagraphNodeOneAddRadioButton ) {
+
+//             const button = screen.getByTestId('multiple-choice-custom-radio-button-add');
+
+//             if ( button ) {
+
+//                    console.log('@@@multipleChoiceParagraphNodeOneAddRadioButton button')
+
+//                   // button.click()
+
+//                    await user.click( button );
+//                 //    await user.dblClick( button );
+//                 //    await user.tripleClick( button );
+
+//                     await waitFor(() => {
+
+//                         console.log('await', button)
+//                         //expect(screen.get(/welcome, alice/i)).toBeInTheDocument();
+
+//                             // expect(mockHandleRadioButtonGroup).toHaveBeenCalled();
+//                             // expect(mockHandleRadioButtonGroup).toHaveBeenCalledTimes( 1 );
+
+//                     });
+//             }
+//          }
+
+//         expect((multipleChoiceParagraphNodeOne)?.id).toStrictEqual( props?.paragraphNodeId );
+//         expect((multipleChoiceParagraphNodeOneAddRadioButton)?.id).toStrictEqual( props?.radio.multipleChoiceParagraphNodeAddNewSelectionControlButtonGrpId );
+//         expect(multipleChoiceParagraphNodeOne).toHaveBeenCalled();
+//         // expect(mockHandleRadioButtonGroup).toHaveBeenCalledTimes( 1 );
+        
+//     });

@@ -1,0 +1,11 @@
+// const chemicalFormula = '\\ce{2 H2 + O2 -> 2 H2O}';
+// const chemForm2 = '{Hg^2+ ->[I-] HgI2->[I-] [Hg^{II}I4]^2-}'
+//const chemForm4 = '{Zn^2+ <=>[+ 2OH-][+ 2H+] $\underset{\text{amphoteres Hydroxid}}'
+//const chemForm4 = '{Zn^2+ <=>[+ 2OH-][+ 2H+] {text{amphoteres Hydroxid}}$}'
+// const chemForm4 = `$\ce{Zn^{2+} <=>[\ce{+ 2OH-}][\ce{+ 2H+}] \underset{amphoteres Hydroxid}{Zn(OH)2}}`
+// const chemForm5 = `\\ce{Zn^2+ + 2OH- <=>[+ 2OH-][+ 2H+] \\underset{\\text{amphoteres Hydroxid}}{\\ce{Zn(OH)2}}}`;
+// const chemForm5 = `\\ce{Zn^2+ + 2OH- <=>[+ 2OH-][+ 2H+] \\underset{\\text{amphoteres Hydroxid}}{\\ce{Zn(OH)2}}}`;
+// const chemForm5 = `
+//     Zn^2+ <=>[+ 2OH-][+ 2H+] \\underset{{amphoteres Hydroxid}}{{Zn(OH)2 v}} <=> [+ 2OH-][+ 2H+] \\underset{{Hydroxozikat}}{{[Zn(OH)4]^2-}}
+//  `;
+// const chemForm3 = '\\ce{CH4 + 2O^2 -> CO2 + 2H2O}';

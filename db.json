@@ -1,0 +1,15 @@
+{
+  "sessions": [
+    { "id": 1, "author": "testSessionId0001", "url": "ws://localhost:443/" },
+    { "id": 2, "author": "testSessionId0002", "url": "ws://localhost:443/" },
+    { "id": 3, "author": "testSessionId0003", "url": "ws://localhost:443/" },
+    { "id": 4, "author": "testSessionId0004", "url": "ws://localhost:443/" }
+  ],
+  "posts": [
+    { "id": 1, "title": "json-server", "author": "typicode" }
+  ],
+  "comments": [
+    { "id": 1, "body": "some comment", "postId": 1 }
+  ],
+  "profile": { "name": "typicode" }
+}

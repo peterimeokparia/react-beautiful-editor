@@ -1,0 +1,256 @@
+import type { IMessageData, SerializedSelectionType } from "../../../../../../types";
+import { paragraphBlockProps } from "../../../../ParagraphBlockComponent/tests/helpers";
+import { getByTestId } from "@testing-library/dom";
+import { WsMessageEnum } from "../../../../../../enums";
+import FileUpload from "../..";
+import DomNodeSelectionTestHelper from "../../../../../../testHelpers/domNodeSelectionTestHelper";
+import Media from "../../../media";
+import EditorOperationsManager from "../../../../../../operations/editorOperationsManager";
+
+
+export class FileUploadTestHelper extends DomNodeSelectionTestHelper {
+    constructor() { super() } 
+
+    async arrange_Handles_Single_Media_File_Upload() {  // in progress
+        try {
+           
+            let {
+                mockReadAsDataURL,
+                mockAddEventListener,
+                mockFileReader,
+                mockRemoveEventListener,
+                onloadCallback,
+                parentBlock, 
+                imageFile,
+                fileUphold,
+                media,
+            } = this.getFileUploadData();
+               
+
+            function nonAnonymous (this: FileReader) {
+                this.readAsDataURL = mockReadAsDataURL;
+                this.addEventListener = mockAddEventListener.mockImplementation((event, callback) => {
+                    if (event === 'load') {
+                        onloadCallback = callback as (event: Event) => void;
+                    }
+                });
+                this.removeEventListener = mockRemoveEventListener.mockImplementation((event, _callback) => {
+                    if (event === 'load') {
+                        // onloadCallback = null;
+                    }
+                });
+                // You can also mock the 'onload' property directly if your component uses property assignment
+                Object.defineProperty(this, 'onload', {
+                    set: (cb) => { onloadCallback = cb as (event: Event) => void; },
+                    get: () => onloadCallback,
+                });
+
+                 return  mockFileReader();
+                }
+
+                // Mock the global FileReader constructor
+                jest.spyOn(global, 'FileReader').mockImplementation( nonAnonymous );
+
+                // Helper function to simulate the 'load' event
+                const triggerOnLoad = (result: string, _fileName: string) => {
+                    if (onloadCallback) {
+                        // Create a mock event object with the necessary 'target' property
+                        const mockEvent = {
+                        target: {
+                            result,
+                        },
+                        // You can add other properties of a ProgressEvent if needed (e.g., total, loaded)
+                        } as unknown as ProgressEvent<FileReader>; // Type assertion for convenience
+                        onloadCallback(mockEvent);
+                    }
+                };
+
+                // const mockFileReader = this.createMockeFileReader();
+                //  const reader = new FileReader();
+                // jest.spyOn(global, 'FileReader')?.mockImplementation(function () {
+                //     onload = jest.fn(); // component will assign the actual handler here
+                // });
+                // const handleChange = async (event: React.ChangeEvent<HTMLInputElement>) => {
+                //     console.log('@@@@@@@@@@@@@@@')
+                //     await fileUphold?.handleSingleFileChange(event, new Media(), clickNodesEventMessageData);
+                //     const files = event.target.files;
+                //     if (files && files.length > 0) {
+                //     console.log('File uploaded:', files[0].name);
+                //     // You would typically lift this state up or handle the file here
+                //     }
+                // };
+
+                document.body.innerHTML = `
+                    <div data-testid="editable-div" id="test-div" contenteditable="true">
+                        <p id=${parentBlock?.id} data-testid="first-paragraph-testId">This is the initial text!</p>
+                        <input id='file-upload-input' type='file' accept="image/*, video/*"  />
+                    </div>
+                `;
+                  
+                const editableDiv = getByTestId(document.body, 'editable-div');
+                const paragraphNode = document.getElementById(parentBlock?.id!)!;
+                const fileInput = document.getElementById('file-upload-input');
+
+                if ( fileInput ) {
+
+                    fileInput.onchange = async function(_e) {
+                        // await fileUphold?.handleSingleFileChange( e as unknown as React.ChangeEvent<HTMLInputElement> )
+                        //  const files = e!.target!.files;
+                        const reader = new FileReader();
+                        // Define the onload function before calling readAs...
+                        reader.onload = (e) => {
+                            console.log('FileReader onload has run.'); // This will run
+                            // e.target.result contains the data URL or ArrayBuffer
+                            if (e.target?.result) {
+                            // setFileResult(e.target.result); // Update state to trigger re-render with data
+                            } else {
+                                // setError("Could not read file result.");
+                            }
+                        };
+                        
+                        reader.onerror = (error) => {
+                            console.error('FileReader error: ', error);
+                            // setError("Error reading file.");
+                        };
+
+                        // Start reading the file
+                        // Use readAsDataURL for image sources, or readAsText for text files
+                        reader.readAsDataURL(imageFile);
+                    }
+                }
+
+                const range = document.createRange();
+                range.setStart(paragraphNode?.firstChild!, 5);
+                range.setEnd(paragraphNode?.firstChild!, 5);
+                range.collapse();
+                const mockRange = jest.spyOn(document, 'createRange').mockReturnValue(range);
+
+                const selection = document.getSelection();
+                selection?.removeAllRanges();
+                selection?.addRange( range );
+                const mockSelection = jest.spyOn(document, 'getSelection').mockReturnValue(selection);
+                
+            return {
+                parentBlock,
+                fileInput, 
+                imageFile,
+                fileUphold,
+                media,
+                paragraphNode,
+                editableDiv,
+                mockRange,
+                mockSelection,
+                triggerOnLoad
+                // mockFileReader
+            };
+
+        } catch (error) {
+            console.log('arrange_insert_content_on_file_upload', error);
+            throw error;
+        }
+    }
+
+
+    async arrange_Negotiate_Mime_Type() {
+        try {
+            // Define the mock class for FileReader
+
+
+
+                
+            return {
+            
+            };
+
+        } catch (error) {
+            console.log('arrange_insert_content_on_file_upload', error);
+            throw error;
+        }
+    }
+
+    arrange_insert_video_block_on_file_upload() {
+        try {
+
+        } catch (error) {
+            console.log('arrange_insert_content_on_file_upload', error);
+            throw error;
+        }
+    }
+
+    private getFileUploadData() {
+        try {
+            const mockFileReader = jest.fn();
+            const mockReadAsDataURL = jest.fn();
+            const mockAddEventListener = jest.fn();
+            const mockRemoveEventListener = jest.fn();
+            let onloadCallback: (((event: Event) => void) | null) = jest.fn();
+
+            const parentBlock = paragraphBlockProps.block;
+            const media = new Media();
+            const fileId = 'file01';
+            const alt = 'alt';
+            const caption = 'caption';
+            const author = '001';
+            const handleSelectionData = jest.fn();
+            const handleClickData = jest.fn();
+
+            const imageFile = this.createMockFile('testNewImage', 124, 'image/jpeg');
+
+            const editorOperations = new EditorOperationsManager(
+                author,
+                handleSelectionData,
+                handleClickData
+            );
+            
+            const serializedSelectionData: SerializedSelectionType = {
+                startPath: [0], startOffset: 5,
+                endPath: [0], endOffset: 5
+            };
+
+            const clickNodesEventMessageData: IMessageData = { 
+                messageId: WsMessageEnum.MouseClickCursorMovement,
+                author: '001',
+                startOffset: 5,
+                endOffset: 5,
+                paragraphNodeId: parentBlock?.id,
+                focusedNodeId: parentBlock?.id,
+                paragraphCollection: [ parentBlock?.id ],
+                serializedSelectionData,
+                cursorManagerCursorPositionNode: null,
+                cursorManagerCursorPositionCaretOffset: 5,
+                cursorManager: editorOperations?.cursorPositionManager
+            };
+
+            const fileUphold = new FileUpload(
+                parentBlock,
+                parentBlock, 
+                fileId,
+                alt,
+                caption
+            );
+
+            return {
+                onloadCallback,
+                parentBlock,
+                fileId,
+                alt,
+                caption,
+                author,
+                media,
+                editorOperations,
+                imageFile,
+                clickNodesEventMessageData,
+                fileUphold,
+                mockFileReader,
+                mockReadAsDataURL,
+                mockAddEventListener,
+                mockRemoveEventListener,
+                handleSelectionData,
+                handleClickData,
+            };
+        } catch (error) {
+            console.log('error', error);
+            throw Error;
+        }
+    }
+}

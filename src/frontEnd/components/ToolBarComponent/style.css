@@ -1,0 +1,47 @@
+.toolbar-container {
+  position: relative; /* Needed to position the toolbar content relative to the trigger */
+  display: inline-block; /* Ensures the container only takes up necessary space */
+  /* Add initial styling for your main button/trigger */
+}
+
+.main-button {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.toolbar-content {
+  position: absolute;
+  bottom: 100%; /* Position the toolbar above the main button */
+  left: 0;
+  right: 0;
+  background-color: #f1f1f1;
+  padding: 10px;
+  box-shadow: 0px -4px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-around;
+  /* Initial state: hidden and rolled in */
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(10px); /* Start slightly below the final position */
+  transition: visibility 0.3s ease, opacity 0.3s ease, transform 0.3s ease; /* Add smooth transition */
+}
+
+.toolbar-content.visible {
+  /* Final state: visible and rolled out */
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.toolbar-content button {
+  padding: 5px 10px;
+  margin: 0 5px;
+  background-color: #ddd;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
